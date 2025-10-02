@@ -1,0 +1,1 @@
+Welkom op de wiki van Beckhoff documentatie! In deze wiki is alle documentatie te vinden over Beckhoff documentatie en de de ontwikkeling ervan. Hierbij gaat het voornamelijk om handige stukken code die vaker gebruikt worden.
